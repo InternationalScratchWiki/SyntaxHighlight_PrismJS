@@ -15,6 +15,7 @@
 
 use MediaWiki\Hook\ParserFirstCallInitHook;
 use MediaWiki\Hook\EditPage__showEditForm_initialHook;
+use MediaWiki\Html\Html;
 
 class SyntaxHighlight implements ParserFirstCallInitHook {
     /* Mapping of PrismJS language to ResourceLoader name */
